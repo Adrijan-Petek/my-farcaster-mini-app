@@ -1,0 +1,17 @@
+{
+  "accountAssociation": {
+    "header": "replace-with-header",
+    "payload": "replace-with-payload",
+    "signature": "replace-with-signature"
+  },
+  "miniapp": {
+    "version": "1",
+    "name": "My Farcaster Mini App",
+    "iconUrl": "https://yourdomain.com/icon.png",
+    "homeUrl": "https://yourdomain.com/",
+    "imageUrl": "https://yourdomain.com/og-image.png",
+    "buttonTitle": "Open Mini App",
+    "splashImageUrl": "https://yourdomain.com/icon.png",
+    "splashBackgroundColor": "#ffffff"
+  }
+}
